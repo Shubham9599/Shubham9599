@@ -1,8 +1,8 @@
 <h1 align="center">Hi 👋, I'm Shubham Kumar</h1>
-<h3 align="center">Java | Spring Boot | Backend Engineer</h3>
+<h3 align="center">Backend Engineer | Building Scalable & Distributed Systems</h3>
 
 <p align="center">
-Building scalable backend systems, secure APIs, and production-ready applications using Java & Spring Boot.
+Building scalable backend systems, secure APIs, and distributed microservices using Java, Spring Boot, Kafka, and cloud-native tools.
 </p>
 
 ---
@@ -12,12 +12,20 @@ Building scalable backend systems, secure APIs, and production-ready application
 
 ---
 
+## 💼 What I Bring
+- ⚡ Build production-ready backend systems with clean architecture
+- 🔐 Implement secure authentication systems (JWT, RBAC)
+- 🚀 Design scalable microservices and distributed systems
+- 🐳 Deploy containerized applications using Docker & cloud platforms
+
+---
+
 ## 👨‍💻 About Me
 - 🔹 Java Backend Developer specializing in **Spring Boot & REST APIs**
-- 🔹 Experience with **monolithic & microservice architectures**
+- 🔹 Experience with **Monolithic & Microservices Architecture**
 - 🔹 Strong understanding of **JWT authentication, security, and database design**
+- 🔹 Hands-on with **Kafka, Eureka & distributed systems**
 - 🔹 Passionate about **clean code, performance, and scalability**
-- 🔹 Comfortable working with **cloud & containerized environments**
 
 ---
 
@@ -29,8 +37,14 @@ Building scalable backend systems, secure APIs, and production-ready application
 ![Spring Security](https://img.shields.io/badge/Spring%20Security-%236DB33F.svg?style=for-the-badge&logo=spring-security&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
 
+### 🧩 Microservices & Event-Driven Architecture
+![Spring Cloud](https://img.shields.io/badge/Spring%20Cloud-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
+![Eureka](https://img.shields.io/badge/Eureka%20Discovery-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000000.svg?style=for-the-badge&logo=apachekafka&logoColor=white)
+
 ### 🗄️ Databases
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23336791.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
 
 ### 🌐 Frontend (Supporting)
@@ -51,29 +65,55 @@ Building scalable backend systems, secure APIs, and production-ready application
 ## 🧩 Backend Expertise
 - RESTful API Design
 - Spring MVC / Spring Data JPA
-- Authentication & Authorization (JWT)
+- Authentication & Authorization (JWT, RBAC)
+- Microservices Architecture (Spring Boot + Spring Cloud)
+- Service Discovery using Eureka
+- Event-Driven Systems with Apache Kafka
+- Inter-service Communication (REST / Messaging)
 - Exception Handling & Validation
-- Database Schema Design
+- Database Schema Design (MySQL, PostgreSQL)
 - Dockerized Applications
 - Deployment on Cloud Servers
 - API Testing & Debugging
 
 ---
 
-## 📌 Featured Projects
-> *(Pin these repositories on your GitHub for maximum impact)*
+## 🏗️ Architecture Skills
+- Monolith → Microservices Migration
+- Event-Driven Architecture (Kafka)
+- Service Discovery & Load Balancing (Eureka)
+- API Gateway Pattern
+- Distributed System Design Basics
 
-### 🔹 Spring Boot REST API
-- Secure REST API with JWT authentication
-- Role-based access control
-- MySQL database integration
-- Dockerized deployment
+---
+
+## 📌 Featured Projects
+
+### 🔹 Microservices E-Commerce Backend
+- Designed microservices architecture using Spring Boot & Spring Cloud  
+- Implemented service discovery using Eureka  
+- Used Apache Kafka for async communication between services  
+- Each service independently deployable (Dockerized)  
+- PostgreSQL used for persistent storage  
+
+### 🔹 Spring Boot REST API (Auth System)
+- Secure REST API with JWT authentication  
+- Role-based access control (RBAC)  
+- MySQL database integration  
+- Dockerized deployment  
 
 ### 🔹 Enterprise Management System
-- Modular Spring Boot architecture
-- Server-side rendering with Thymeleaf
-- Optimized SQL queries
-- Clean layered design
+- Modular Spring Boot architecture  
+- Server-side rendering with Thymeleaf  
+- Optimized SQL queries for performance  
+- Clean layered design  
+
+---
+
+## 📚 Currently Exploring
+- Advanced Microservices Patterns
+- Kafka Stream Processing
+- System Design & Scalability
 
 ---
 
@@ -93,8 +133,3 @@ Building scalable backend systems, secure APIs, and production-ready application
 
 ## 🧠 Engineering Philosophy
 > “Write code for humans first, computers second.”
-
----
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
